@@ -43,11 +43,7 @@ We maintain the watchers for Vim and VS Code. The others are made and maintained
 - :gh:`OlivierMary/aw-watcher-jetbrains` - For all JetBrains editors IDEA/Goland/Android Studio/PyCharm/WebStorm/DataGrip/RubyMine/... `See compatibility/Download <https://plugins.jetbrains.com/plugin/11361-activity-watcher>`_, by :gh-user:`OlivierMary`.
 - :gh:`LaggAt/ActivityWatchVS` - Visual Studio extension, by :gh-user:`LaggAt`
 - :gh:`kostasdizas/aw-watcher-sublime` - Sublime Text 3, by :gh-user:`kostasdizas`, and others
-- :gh:`NicoWeio/aw-watcher-atom` - Atom, by :gh-user:`NicoWeio`. No longer maintained, since Atom itself was discontinued in 2022.
-- :gh:`pytlus93/aw-watcher-netbeans` - NetBeans 18, by :gh-user:`pytlus93`.
-- :gh:`pytlus93/aw-watcher-notepadpp` - Notepad++ plugin for Windows, by :gh-user:`pytlus93`.
-- :gh:`pytlus93/aw-watcher-plsql-developer` - PL/SQL Developer plugin for Windows, by :gh-user:`pytlus93`.
-- :gh:`GrimmTheShrimp/aw-watcher-obsidian` - Obsidian.md extension, in Obsidian's community plugins, by :gh-user:`GrimmTheShrimp`. Last updated in 2023.
+- :gh:`GrimmTheShrimp/aw-watcher-obsidian` - Obsidian plugin, listed as "ActivityWatch" in Obsidian's community plugins, by :gh-user:`GrimmTheShrimp`. Last updated in 2023.
 - :gh:`lowitea/aw-watcher.nvim` - neovim extension, by :gh-user:`lowitea`.
 - :gh:`sachk/aw-watcher-zed` - Zed extension, by :gh-user:`sachk`.
 
